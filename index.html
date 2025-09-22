@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Krishna Agarwal | Python Developer</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    .typing::after { content: '|'; animation: blink 1s infinite; margin-left:6px; }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    /* Waves animation */
+    .waves { position: absolute; bottom: 0; left: 0; width: 100%; height: 160px; overflow: hidden; line-height: 0; z-index:5; }
+    .waves svg { position: relative; display: block; width: calc(200% + 1.3px); height: 160px; }
+    .waves .shape-fill { animation: moveWaves 10s linear infinite; transform-origin: 0 0; }
+    @keyframes moveWaves { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+    /* small visual tweak so hero content sits above waves */
+    #home .content { z-index: 10; position: relative; }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-blue-50 to-white text-gray-900">
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-sm shadow-md z-50">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+      <div class="text-blue-700 font-bold text-xl">Krishna Agarwal</div>
+      <nav class="space-x-6 text-gray-700 font-medium">
+        <a href="#home" class="hover:text-blue-600">Home</a>
+        <a href="#about" class="hover:text-blue-600">About</a>
+        <a href="#skills" class="hover:text-blue-600">Skills</a>
+        <a href="#projects" class="hover:text-blue-600">Projects</a>
+        <a href="#contact" class="hover:text-blue-600">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO (with animated SVG waves underneath) -->
+  <section id="home" class="relative min-h-screen flex items-center pt-24 pb-12 overflow-hidden">
+    <!-- background gradient -->
+    <div class="absolute inset-0 bg-gradient-to-r from-blue-400 via-indigo-600 to-violet-700 opacity-95"></div>
+
+    <div class="max-w-7xl mx-auto w-full px-6 content flex flex-col md:flex-row items-center gap-10">
+      <!-- left text -->
+      <div class="md:w-1/2 text-white" data-aos="fade-right">
+        <h1 class="text-5xl md:text-6xl font-extrabold leading-tight drop-shadow-lg">
+          Hi, I'm <span class="text-yellow-300">Krishna Agarwal</span>
+        </h1>
+        <p class="mt-6 text-2xl md:text-3xl font-medium">
+          <span id="typing" class="typing"></span>
+        </p>
+
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="#contact" class="inline-block bg-yellow-300 text-gray-900 px-6 py-3 rounded-full font-semibold shadow-lg hover:bg-yellow-200 transition">
+            Contact Me
+          </a>
+          <a href="#projects" class="inline-block bg-white text-blue-700 px-6 py-3 rounded-full font-semibold shadow hover:bg-gray-100 transition">
+            View Projects
+          </a>
+        </div>
+      </div>
+
+      <!-- right photo -->
+      <div class="md:w-1/2 flex justify-center" data-aos="fade-left">
+        <div class="relative">
+          <img
+            src="https://i.postimg.cc/FzPKwy5s/Whats-App-Image-2025-09-21-at-17-46-36-b2fffd6a.jpg"
+            alt="Krishna Agarwal"
+            class="w-80 h-80 md:w-[28rem] md:h-[28rem] rounded-full object-cover border-8 border-white shadow-2xl"
+          />
+          <div class="absolute inset-0 rounded-full border-4 border-yellow-300 animate-ping pointer-events-none"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Waves SVGs (animated) -->
+    <div class="waves pointer-events-none" aria-hidden="true">
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(0,0)">
+          <path d="M321.39 56.44c58-10.79 114.12-30.13 172-41.86 82.28-16.69 168.06-17.71 250.45-3.45 92.31 15.86 183.24 46.49 277.46 59.77 58.61 8.28 117.78 6.48 176.18-1.54V120H0V16.48c99.15 18.59 198.94 42.73 298.56 53.49z" fill="#ffffff" class="shape-fill" opacity="0.95"></path>
+          <path d="M0 40c150 80 300 0 450 20s300 40 450-20 300 40 450 20V120H0z" fill="#dbeafe" class="shape-fill" opacity="0.6"></path>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ABOUT (timeline/tree with slide animations) -->
+  <section id="about" class="py-20 bg-white">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-700 mb-12">👨‍💻 About Me</h2>
+
+      <div class="relative pl-8">
+        <!-- vertical line -->
+        <div class="absolute left-3 top-0 bottom-0 w-1 bg-blue-600/80 rounded"></div>
+
+        <!-- Node 1 -->
+        <div class="mb-12 relative" data-aos="fade-right">
+          <div class="absolute -left-6 top-2 w-6 h-6 rounded-full bg-blue-600 border-4 border-white"></div>
+          <h3 class="text-xl font-semibold text-blue-700">🎓 Education</h3>
+          <p class="mt-2 text-gray-700">
+            Undergraduate in <strong>Electronics (AI)</strong> with a focus on Artificial Intelligence and advanced technologies.
+          </p>
+        </div>
+
+        <!-- Node 2 -->
+        <div class="mb-12 relative" data-aos="fade-left" data-aos-delay="150">
+          <div class="absolute -left-6 top-2 w-6 h-6 rounded-full bg-blue-600 border-4 border-white"></div>
+          <h3 class="text-xl font-semibold text-blue-700">💼 Experience</h3>
+          <p class="mt-2 text-gray-700">
+            <strong>2 years of experience</strong> as a <strong>Python Developer</strong>, working on automation, AI models, and backend systems.
+          </p>
+        </div>
+
+        <!-- Node 3 -->
+        <div class="mb-12 relative" data-aos="fade-right" data-aos-delay="300">
+          <div class="absolute -left-6 top-2 w-6 h-6 rounded-full bg-blue-600 border-4 border-white"></div>
+          <h3 class="text-xl font-semibold text-blue-700">❤️ Passion</h3>
+          <p class="mt-2 text-gray-700">
+            Enthusiastic about <strong>AI, problem solving, and innovation</strong>. Always exploring new technologies and building impactful projects.
+          </p>
+        </div>
+
+        <!-- Node 4 -->
+        <div class="relative" data-aos="fade-left" data-aos-delay="450">
+          <div class="absolute -left-6 top-2 w-6 h-6 rounded-full bg-blue-600 border-4 border-white"></div>
+          <h3 class="text-xl font-semibold text-blue-700">🚀 Goal</h3>
+          <p class="mt-2 text-gray-700">
+            To become a <strong>leading AI Developer</strong> and contribute to cutting-edge solutions that improve lives.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="py-20 bg-gradient-to-b from-gray-50 to-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-700 mb-12">🛠 Skills</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg text-center">🐍 Python</div>
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg text-center">🗄 MySQL</div>
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg text-center">🌐 Django / Flask</div>
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg text-center">⚡ FastAPI & APIs</div>
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg text-center">🤖 AI / ML</div>
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg text-center">☁️ Cloud & Deployment</div>
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg text-center">🔧 Git / GitHub</div>
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg text-center">📊 Data Analysis</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-center text-blue-700 mb-12">📂 Projects</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Keep the projects you asked for, with GitHub links -->
+        <div class="bg-gradient-to-r from-blue-50 to-blue-100 p-6 rounded-xl shadow hover:shadow-xl" data-aos="zoom-in">
+          <h3 class="text-xl font-semibold text-blue-700">Student Management System</h3>
+          <p class="mt-2 text-gray-700">A CRUD-based Python + MySQL project to manage student records, grades, and attendance.</p>
+          <a href="https://github.com/sofiaqueenpythonlover/student-management-using-django" target="_blank" class="mt-4 inline-block text-blue-600 font-medium hover:underline">🔗 View on GitHub</a>
+        </div>
+
+        <div class="bg-gradient-to-r from-blue-50 to-blue-100 p-6 rounded-xl shadow hover:shadow-xl" data-aos="zoom-in" data-aos-delay="100">
+          <h3 class="text-xl font-semibold text-blue-700">Inventory Management System</h3>
+          <p class="mt-2 text-gray-700">Desktop/web app using Python + MySQL for stock, billing, and reports.</p>
+          <a href="https://github.com/pyGuru123/Inventory-Management-System" target="_blank" class="mt-4 inline-block text-blue-600 font-medium hover:underline">🔗 View on GitHub</a>
+        </div>
+
+        <div class="bg-gradient-to-r from-blue-50 to-blue-100 p-6 rounded-xl shadow hover:shadow-xl" data-aos="zoom-in" data-aos-delay="200">
+          <h3 class="text-xl font-semibold text-blue-700">Library Management System</h3>
+          <p class="mt-2 text-gray-700">Python + MySQL system for handling book records, issuing, and user management (GUI).</p>
+          <a href="https://github.com/pratikdaigavane/Library-Management-System" target="_blank" class="mt-4 inline-block text-blue-600 font-medium hover:underline">🔗 View on GitHub</a>
+        </div>
+
+        <div class="bg-gradient-to-r from-blue-50 to-blue-100 p-6 rounded-xl shadow hover:shadow-xl" data-aos="zoom-in" data-aos-delay="300">
+          <h3 class="text-xl font-semibold text-blue-700">Expense Tracker</h3>
+          <p class="mt-2 text-gray-700">Track daily expenses with Python & MySQL, visual reports and export.</p>
+          <a href="https://github.com/topics/expense-tracker-python" target="_blank" class="mt-4 inline-block text-blue-600 font-medium hover:underline">🔗 GitHub Examples</a>
+        </div>
+
+        <div class="bg-gradient-to-r from-blue-50 to-blue-100 p-6 rounded-xl shadow hover:shadow-xl" data-aos="zoom-in" data-aos-delay="400">
+          <h3 class="text-xl font-semibold text-blue-700">Hospital Management System</h3>
+          <p class="mt-2 text-gray-700">Manage patients, doctors, appointments and billing using Python + MySQL.</p>
+          <a href="https://github.com/topics/hospital-management-python" target="_blank" class="mt-4 inline-block text-blue-600 font-medium hover:underline">🔗 GitHub Examples</a>
+        </div>
+
+        <div class="bg-gradient-to-r from-blue-50 to-blue-100 p-6 rounded-xl shadow hover:shadow-xl" data-aos="zoom-in" data-aos-delay="500">
+          <h3 class="text-xl font-semibold text-blue-700">Online Quiz System</h3>
+          <p class="mt-2 text-gray-700">Quiz app (admin panel, leaderboard) built with Python & MySQL.</p>
+          <a href="https://github.com/topics/quiz-system-python" target="_blank" class="mt-4 inline-block text-blue-600 font-medium hover:underline">🔗 GitHub Examples</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 bg-gradient-to-b from-gray-50 to-white">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-blue-700 mb-8">📬 Contact Me</h2>
+      <p class="text-gray-700 mb-6">Feel free to reach out — I'll get back to you ASAP.</p>
+
+      <!-- Form that opens WhatsApp with prefilled message to your number -->
+      <form id="contactForm" class="max-w-lg mx-auto bg-white p-6 rounded-xl shadow space-y-4">
+        <input id="name" type="text" placeholder="Your name" class="w-full p-3 border rounded-lg" required />
+        <input id="email" type="email" placeholder="Your email" class="w-full p-3 border rounded-lg" required />
+        <textarea id="message" placeholder="Your message" class="w-full p-3 border rounded-lg" rows="4" required></textarea>
+
+        <div class="flex gap-4">
+          <!-- WhatsApp button (opens chat with prefilled message) -->
+          <button id="sendWhatsApp" type="submit" class="flex-1 bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700 transition">
+            💬 Send via WhatsApp
+          </button>
+
+          <!-- Email button -->
+          <a href="mailto:krish.alone.boy.24680@gmail.com" class="flex-1 bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition">
+            ✉️ Send Email
+          </a>
+        </div>
+      </form>
+
+      <p class="mt-6 text-gray-600">Or message directly: <a class="text-blue-600 font-medium" href="https://wa.me/917505974554" target="_blank" rel="noopener">WhatsApp +91 7505974554</a></p>
+      <p class="mt-2 text-gray-600">Email: <a href="mailto:krish.alone.boy.24680@gmail.com" class="text-blue-600">krish.alone.boy.24680@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-white py-6 text-center">
+    <p>© 2025 Krishna Agarwal. All rights reserved.</p>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    // Initialize AOS
+    AOS.init({ duration: 1000, once: true });
+
+    // Typing effect (simple, no external libs)
+    (function(){
+      const roles = ["Python Developer 🐍", "AI Enthusiast 🤖", "Problem Solver ⚡", "Backend Engineer 💻"];
+      const el = document.getElementById('typing');
+      let r = 0, i = 0, deleting = false;
+
+      function tick() {
+        const full = roles[r];
+        if (!deleting) {
+          el.textContent = full.substring(0, i+1);
+          i++;
+          if (i === full.length) { deleting = true; setTimeout(tick, 1500); return; }
+        } else {
+          el.textContent = full.substring(0, i-1);
+          i--;
+          if (i === 0) { deleting = false; r = (r+1) % roles.length; }
+        }
+        setTimeout(tick, deleting ? 60 : 100);
+      }
+      document.addEventListener('DOMContentLoaded', tick);
+    })();
+
+    // Contact form -> open WhatsApp with prefilled message to your number +91 7505974554
+    (function(){
+      const form = document.getElementById('contactForm');
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const message = document.getElementById('message').value.trim();
+
+        // Build message
+        const text = `Hello Krishna,%0A%0AMy name is ${encodeURIComponent(name)}.%0AEmail: ${encodeURIComponent(email)}%0A%0AMessage:%0A${encodeURIComponent(message)}`;
+
+        // Correct WhatsApp link (international format +91)
+        const waLink = `https://wa.me/917505974554?text=${text}`;
+
+        // Open WhatsApp in new tab
+        window.open(waLink, '_blank');
+      });
+    })();
+  </script>
+</body>
+</html>
